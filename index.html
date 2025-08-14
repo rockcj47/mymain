@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPG to PNG Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JPG to PNG Converter</h1>
+        <p>Convert your JPG images to PNG format with a single click.</p>
+        <div class="converter">
+            <input type="file" id="jpg-input" accept="image/jpeg" hidden>
+            <button id="upload-btn">Upload JPG</button>
+            <div class="preview">
+                <img id="image-preview" src="" alt="Image Preview">
+            </div>
+            <button id="convert-btn" disabled>Convert to PNG</button>
+            <a id="download-link" href="#" download="converted.png" class="hidden">Download PNG</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
